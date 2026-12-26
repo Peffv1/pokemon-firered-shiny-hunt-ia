@@ -2,7 +2,7 @@
 
 Rota, método e pacote por **Peffv**. / Route, method and package by **Peffv**.
 
-![Capa — FireRed com IA: zerar + shiny hunt, sem cheat / Cover — AI FireRed: beat the game + shiny hunt, no cheats](media/01-capa.png)
+![Capa — FireRed com IA: zerar + shiny hunt, sem cheat / Cover — AI FireRed: beat the game + shiny hunt, no cheats](media/01-capa.svg)
 
 ## Português
 
@@ -76,47 +76,47 @@ legal, apenas incomum — e está declarado aqui.
 
 ### Galeria / Gallery
 
-![Magikarp shiny / Shiny Magikarp](media/02-magikarp-shiny.png)
+![Magikarp shiny / Shiny Magikarp](media/02-magikarp-shiny.svg)
 
 *Magikarp shiny, um dos primeiros estáticos. / Shiny Magikarp, one of the first statics.*
 
-![Eevee shiny / Shiny Eevee](media/03-eevee-shiny.png)
+![Eevee shiny / Shiny Eevee](media/03-eevee-shiny.svg)
 
 *Eevee shiny, mantido sem evoluir. / Shiny Eevee, kept unevolved.*
 
-![Dois Snorlax shiny / Two shiny Snorlax](media/04-dois-snorlax-shiny.png)
+![Dois Snorlax shiny / Two shiny Snorlax](media/04-dois-snorlax-shiny.svg)
 
 *Os dois Snorlax shiny. / Both shiny Snorlax.*
 
-![Progresso da run / Run progress](media/05-progresso.png)
+![Progresso da run / Run progress](media/05-progresso.svg)
 
 *Progresso da run. / Run progress.*
 
-![Método legítimo / Legitimate method](media/06-metodo.png)
+![Método legítimo / Legitimate method](media/06-metodo.svg)
 
 *Método: emulador, inputs e timing — sem escrita em RAM. / Method: emulator, inputs and timing — no RAM writes.*
 
-![Mewtwo shiny Timid 171 / Shiny Timid Mewtwo, IV total 171](media/07-mewtwo-171.png)
+![Mewtwo shiny Timid 171 / Shiny Timid Mewtwo, IV total 171](media/07-mewtwo-171.svg)
 
 *Mewtwo shiny Timid, total de IVs 171, na Master Ball. / Shiny Timid Mewtwo, IV total 171, in the Master Ball.*
 
-![Suicune shiny na Poké Ball normal / Shiny Suicune in a normal Poké Ball](media/08-suicune-pokeball.png)
+![Suicune shiny na Poké Ball normal / Shiny Suicune in a normal Poké Ball](media/08-suicune-pokeball.svg)
 
 *Suicune shiny na Poké Ball normal. / Shiny Suicune in a normal Poké Ball.*
 
-![Fita de Campeão no Mewtwo shiny / Champion ribbon on the shiny Mewtwo](media/09-fita-campeao.png)
+![Fita de Campeão no Mewtwo shiny / Champion ribbon on the shiny Mewtwo](media/09-fita-campeao.svg)
 
 *Fita de Campeão no Mewtwo shiny. / Champion ribbon on the shiny Mewtwo.*
 
-![Dragonite shiny da Safari Zone / Safari Zone shiny Dragonite](media/10-dragonite-safari.png)
+![Dragonite shiny da Safari Zone / Safari Zone shiny Dragonite](media/10-dragonite-safari.svg)
 
 *Dragonite shiny, via Dratini shiny da Safari Zone. / Shiny Dragonite, from a Safari Zone shiny Dratini.*
 
-![Ditto shiny na Route 14 / Shiny Ditto on Route 14](media/11-ditto-route14.png)
+![Ditto shiny na Route 14 / Shiny Ditto on Route 14](media/11-ditto-route14.svg)
 
 *Ditto shiny na Route 14. / Shiny Ditto on Route 14.*
 
-![Resultado final / Final result](media/12-resultado-final.png)
+![Resultado final / Final result](media/12-resultado-final.svg)
 
 *Resultado final, checkpoint C51. / Final result, checkpoint C51.*
 
