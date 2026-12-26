@@ -1,0 +1,6 @@
+*.gba
+*.sav
+tools/
+work/
+checkpoints/
+__pycache__/

@@ -1,0 +1,1 @@
+As imagens em `media/` estão como `.png.b64` (base64) porque o envio ao GitHub por aqui só aceita texto. Para restaurar cada imagem: decodificar o base64 removendo o sufixo `.b64`. O zip original `firered-pacote-final.zip` tinha SHA-256 `a775a66f73011ec8f07357b20811b04d33c4336985805ec98eccfe8d228ad00d`.
